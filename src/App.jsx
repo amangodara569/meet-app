@@ -17,6 +17,7 @@ const App = () => {
 
           {/* public route */}
             <Route path='/login' element={<Login mode="Login" />} />
+            {/* what is this mode = "Login" or "Register" , it is a prop that will be passed to the component , will be used to determine the content of the component */}
             <Route path='/register' element={<Register mode="Register" />} />
             
           {/* private route */}
